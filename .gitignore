@@ -1,0 +1,17 @@
+data/
+datasets/
+venv/
+runs/detect/wider_face_yolov8n/weights/*
+!runs/detect/wider_face_yolov8n/weights/best.pt
+runs/detect/wider_face_yolov8n/train_*
+runs/detect/wider_face_yolov8n/val_*
+
+runs/detect/wider_face_yolov11n/weights/*
+!runs/detect/wider_face_yolov11n/weights/best.pt
+runs/detect/wider_face_yolov11n/train_*
+runs/detect/wider_face_yolov11n/val_*
+
+yolov8n_face.yaml
+yolov8n-face.pt
+yolov8n.pt
+yolo11n.pt
